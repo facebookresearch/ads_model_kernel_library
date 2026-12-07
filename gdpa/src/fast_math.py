@@ -20,8 +20,6 @@ Provides count-leading-zeros (clz), fast integer divmod via multiply-high,
 and log2 computation.
 """
 
-# pyre-strict
-
 import cutlass  # pyre-ignore[21]
 import cutlass.cute as cute  # pyre-ignore[21]
 from cutlass import Int32, Uint32  # pyre-ignore[21]
